@@ -1,0 +1,36 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# ML artifacts
+models/artifacts/
+*.npz
+*.npy
+*.pkl
+*.joblib
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local database recovery backups
+recovery/
